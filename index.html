@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex - PokeAPI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="titulo">Pokédex</h1>
+        
+        <div class="pokedex">
+            <div class="pokemon-card">
+                <div class="image-container">
+                    <img id="pokemon-image" src="" alt="Pokémon">
+                </div>
+                
+                <div class="info-container">
+                    <h2 id="pokemon-name">Cargando...</h2>
+                    
+                    <div class="type-container">
+                        <p class="label">Tipo:</p>
+                        <div id="pokemon-types" class="types"></div>
+                    </div>
+                    
+                    <div class="stats">
+                        <div class="stat">
+                            <p class="label">Altura:</p>
+                            <p id="pokemon-height" class="value">--</p>
+                        </div>
+                        <div class="stat">
+                            <p class="label">Peso:</p>
+                            <p id="pokemon-weight" class="value">--</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="buttons-container">
+                <button id="btn-prev" class="btn btn-prev">← Anterior</button>
+                <span id="pokemon-id" class="pokemon-id">Pokémon #1</span>
+                <button id="btn-next" class="btn btn-next">Siguiente →</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
